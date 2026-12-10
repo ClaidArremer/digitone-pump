@@ -1,5 +1,9 @@
 # PUMP for Digitone
 
+> **PUMP now lives on in [GESTALT for Digitone](https://github.com/ClaidArremer/digitone-gestalt)**: a wavefolder into this compressor, on the same
+> master page, with the same mod id (`pump`), and it reads PUMP's saved settings. Use one or the other in a
+> build, not both. This repo stays at PUMP 2.12.
+
 An SP-303 Vinyl Sim-style master compressor for the **Elektron Digitone mk1** (and Digitone Keys), as an
 [elekloader](https://github.com/irpina/elekloader) mod (id `pump`). A levelling compressor on everything
 the Digitone plays: turn it on and the mix comes up louder, denser and glued, with a pump that breathes
